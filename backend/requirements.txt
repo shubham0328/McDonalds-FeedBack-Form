@@ -1,0 +1,16 @@
+# McDonald's Feedback Form - Python dependencies
+fastapi==0.110.0
+uvicorn==0.29.0
+pydantic==2.7.0
+python-dotenv==1.0.1
+pydantic-settings==2.0.0
+
+# Database (MySQL)
+pymysql
+SQLAlchemy==2.0.23
+
+# For image/file handling
+Pillow==10.2.0
+
+# Optional: CORS for frontend integration
+starlette-cors==0.0.3

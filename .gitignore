@@ -1,0 +1,114 @@
+# ==========================
+# General
+# ==========================
+.DS_Store
+Thumbs.db
+*.log
+*.env
+*.bak
+*.tmp
+*.swp
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+.history/
+*.code-workspace
+
+# ==========================
+# Node / Angular
+# ==========================
+node_modules/
+dist/
+tmp/
+temp/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.angular/cache/
+.angular/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ==========================
+# Python / FastAPI
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+.env
+venv/
+env/
+ENV/
+.venv/
+.Python
+pip-log.txt
+*.sqlite3
+
+# ==========================
+# MySQL / Database
+# ==========================
+*.sql
+*.db
+*.db-journal
+db.sqlite3
+
+# ==========================
+# OS Specific
+# ==========================
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# ==========================
+# Build / Upload / Static
+# ==========================
+uploads/
+build/
+public/
+staticfiles/
+*.tar.gz
+*.zip
+
+# ==========================
+# IDEs and Tools
+# ==========================
+.idea/
+.project
+.settings/
+*.iml
+*.sublime-project
+*.sublime-workspace
+.pytest_cache/
+.mypy_cache/
+__pypackages__/
+.cache/
+.pyre/
+.pytype/
+
+# ==========================
+# Test / Coverage
+# ==========================
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+nosetests.xml
+test-results/
+.pytest_cache/
+
+# ==========================
+# Environment & Secrets
+# ==========================
+.env
+.env.*
+secrets.json
